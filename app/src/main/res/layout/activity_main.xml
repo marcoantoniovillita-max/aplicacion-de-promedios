@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="top">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="CALIFICACIONES - FERNANDA GARCIA "
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="5dp"
+            android:text="Porcentajes:"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <EditText
+                android:id="@+id/cajaPorcentajeTareas"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="% Tareas"
+                android:inputType="numberDecimal" />
+
+            <EditText
+                android:id="@+id/cajaPorcentajeExamen"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="% Examen"
+                android:inputType="numberDecimal" />
+
+            <EditText
+                android:id="@+id/cajaPorcentajeProyecto"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="% Proyecto"
+                android:inputType="numberDecimal" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#CCCCCC"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Datos del Alumno:"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/cajaFirmasTotales"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Total de firmas en el semestre"
+            android:inputType="number"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/cajaFirmasObtenidas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Firmas que obtuvo el alumno"
+            android:inputType="number"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/cajaCalifExamen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Calificación del Examen (0 al 10)"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/cajaCalifProyecto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Calificación del Proyecto (0 al 10)"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/botonCalcular"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CALCULAR PROMEDIO"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/textoResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aquí aparecerá el resultado..."
+            android:textSize="18sp"
+            android:gravity="center"
+            android:padding="10dp"
+            android:background="#EEEEEE"/>
+
+    </LinearLayout>
+</ScrollView>
