@@ -16,7 +16,7 @@
             android:layout_height="wrap_content"
             android:layout_marginBottom="20dp"
             android:gravity="center"
-            android:text="CALIFICACIONES - FERNANDA GARCIA "
+            android:text="CALIFICACIONES - DAVID GARCIA "
             android:textSize="24sp"
             android:textStyle="bold" />
 
